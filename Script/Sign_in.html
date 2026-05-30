@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Form</title>
+</head>
+<style>
+    * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-image: url(L-M-K-S-image/LogoBeltei.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    width: 400px;
+    /* height: 300px; */
+    background-color: rgb(231, 233, 233);
+    margin: auto;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.container h3{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.container form .group-form{
+    margin-top: 15px;
+}
+.container form .group-form label{
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+.container form .group-form input,textarea, button{
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 2px solid gray;
+    margin-top: 3px;
+}
+textarea{
+    height: 100px;
+}
+button{
+    border: none;
+    color: white;
+    background-color: aqua;
+    transition: all 0.3s;
+    cursor: pointer;
+
+
+}
+button:hover{
+    background-color: aquamarine;
+}
+
+
+</style>
+<body>
+    <div class="container">
+        <h3>Sign in</h3>
+        <form>
+            <div class="group-form">
+                <label for="">Full Name</label> <br>
+                <input type="text">
+            </div>
+            <div class="group-form">
+                <label for="">Email</label> <br>
+                <input type="text">
+            </div>
+            <div class="group-form">
+                <label for="">Subject</label> <br>
+                <input type="text">
+            </div>
+            <div class="group-form">
+                <label>Messege</label> <br>
+                <textarea name="" id=""></textarea>
+            <div class="group-form">
+               <button>Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
